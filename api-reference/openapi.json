@@ -20,6 +20,7 @@
             "post": {
                 "tags": ["Onboarding"],
                 "operationId": "onboardEntity",
+                "summary": "Onboard New Entity",
                 "description": "Create a new entity through the onboarding process.",
                 "requestBody": {
                     "description": "Onboard request body",
@@ -436,6 +437,7 @@
             "post": {
                 "tags": ["Onboarding"],
                 "operationId": "createServiceType",
+                "summary": "Create Service Type",
                 "description": "Create a new service type.",
                 "requestBody": {
                     "description": "Create service type request body",
@@ -698,6 +700,7 @@
             "get": {
                 "tags": ["Onboarding"],
                 "operationId": "getServiceTypes",
+                "summary": "Get All Service Types",
                 "description": "Get all service types.",
                 "responses": {
                     "200": {
@@ -1691,6 +1694,7 @@
                     "Organization"
                 ],
                 "operationId": "getApiKeys",
+                "summary": "Get Organization API Keys",
                 "description": "Retrieve all API keys for a specific user",
                 "security": [
                     {
@@ -1882,6 +1886,7 @@
                     "Organization"
                 ],
                 "operationId": "createApiKey",
+                "summary": "Create Organization API Key",
                 "description": "Create a new API key for a specific user",
                 "security": [
                     {
@@ -2073,6 +2078,7 @@
                     "Organization"
                 ],
                 "operationId": "deleteApiKey",
+                "summary": "Delete Organization API Key",
                 "description": "Delete an API key for a specific user",
                 "security": [
                     {
